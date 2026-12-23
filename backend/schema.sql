@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS amity_noida_leads CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
