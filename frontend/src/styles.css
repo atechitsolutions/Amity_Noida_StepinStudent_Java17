@@ -3,3 +3,1242 @@
 @media(max-width:1100px){nav{gap:13px}nav a{font-size:11px}.hero-layout{grid-template-columns:1fr 430px;gap:25px}.brand img{width:225px}}
 @media(max-width:760px){.topline{font-size:8px}header{height:85px}.brand img{width:215px}.hamb{display:block}nav{display:none;position:absolute;top:85px;left:0;right:0;background:#fff;padding:22px 5%;box-shadow:0 12px 20px #0002;align-items:stretch;flex-direction:column}nav.show{display:flex}nav a{font-size:14px}.hero-layout{grid-template-columns:1fr;padding-top:35px;gap:25px}.hero-copy{padding:15px 0}.hero-copy h1{font-size:52px}.hero-stats{gap:22px}.hero-stats b{font-size:24px}.enquiry{max-width:500px;width:100%;margin:auto;padding:23px 20px}.section{padding:65px 0}.heading h2,.scholarship h2,.storyrow h2{font-size:34px}.benefit-grid{grid-template-columns:1fr 1fr;gap:13px}.benefit img{height:160px}.benefit>div{padding:16px;min-height:150px}.benefit h3{font-size:15px}.benefit p{font-size:11px}.area-grid{grid-template-columns:1fr 1fr}.placement-grid{grid-template-columns:1fr}.placement-grid div{min-height:130px}.placement-grid b{font-size:42px}.scholarship,.storyrow{grid-template-columns:1fr;gap:30px}.scholar-stats{grid-template-columns:1fr}.last h2{font-size:36px}.footergrid{grid-template-columns:1fr;gap:25px}}
 @media(max-width:430px){.benefit-grid{grid-template-columns:1fr}.benefit img{height:210px}.area-grid{grid-template-columns:1fr}.phone-row{grid-template-columns:54px 1fr}.phone-row .otp{grid-column:1/-1;height:42px}.two{grid-template-columns:1fr}.hero-copy h1{font-size:45px}.hero-stats{gap:15px}.hero-stats b{font-size:21px}.hero-stats small{font-size:9px}}
+
+/* ==========================================
+   AMITY NOIDA — HEADER & HERO FIX
+   Only affects header and hero
+========================================== */
+
+/* 1. REDUCE HEADER HEIGHT */
+
+header {
+    height: 82px !important;
+    background: rgba(255,255,255,.98);
+    box-shadow: 0 5px 22px rgba(8,43,76,.09);
+}
+
+.nav {
+    height: 100%;
+    gap: 25px;
+}
+
+/* 2. REDUCE LOGO SIZE */
+
+.brand {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand img {
+    width: 195px !important;
+    max-height: 65px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* 3. NAVIGATION */
+
+nav {
+    gap: clamp(14px, 2vw, 27px);
+}
+
+nav a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #172c42;
+    transition: color .25s ease;
+}
+
+nav a:hover {
+    color: #b18c00;
+}
+
+/* 4. APPLY BUTTON */
+
+.apply {
+    padding: 14px 21px;
+    border-radius: 8px;
+    background: #082b4c;
+    box-shadow: 0 7px 18px rgba(8,43,76,.15);
+    transition: all .3s ease;
+}
+
+.apply:hover {
+    background: #174a75;
+    transform: translateY(-2px);
+}
+
+/* 5. HERO BACKGROUND */
+
+.hero {
+    position: relative;
+    min-height: 700px;
+    isolation: isolate;
+    background: #071c34;
+}
+
+/* Dark cinematic overlay */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background:
+            linear-gradient(
+                    90deg,
+                    rgba(3,17,35,.88) 0%,
+                    rgba(4,23,45,.78) 40%,
+                    rgba(5,25,48,.48) 72%,
+                    rgba(5,25,48,.22) 100%
+            ),
+            linear-gradient(
+                    0deg,
+                    rgba(3,16,32,.45),
+                    transparent 65%
+            );
+}
+
+/* 6. HERO IMAGE */
+
+.hero-bg {
+    opacity: 1 !important;
+    filter: saturate(.82) brightness(.82);
+    background-position: center;
+    background-size: cover;
+}
+
+/* 7. KEEP CONTENT ABOVE OVERLAY */
+
+.hero-layout {
+    position: relative;
+    z-index: 2;
+    grid-template-columns: minmax(0,1fr) 470px;
+    gap: 55px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+/* 8. HERO TEXT */
+
+.hero-copy {
+    max-width: 680px;
+    padding: 30px 0;
+}
+
+.eyebrow {
+    color: #ffcf28;
+    font-size: 12px;
+    letter-spacing: 2.5px;
+    font-weight: 800;
+    text-shadow: 0 2px 12px rgba(0,0,0,.4);
+}
+
+.hero-copy h1 {
+    color: #fff !important;
+    font-size: clamp(50px,5.3vw,76px);
+    line-height: 1.06;
+    letter-spacing: -2px;
+    font-weight: 800;
+    text-shadow: 0 5px 25px rgba(0,0,0,.45);
+    max-width: 650px;
+}
+
+.hero-copy h1 span {
+    color: #ffcf28 !important;
+    text-shadow: 0 5px 20px rgba(0,0,0,.3);
+}
+
+.hero-copy > p {
+    color: #f3f6fa !important;
+    font-size: 16px;
+    line-height: 1.85;
+    max-width: 550px;
+    text-shadow: 0 2px 12px rgba(0,0,0,.55);
+}
+
+/* 9. HERO STATISTICS */
+
+.hero-stats b {
+    color: #fff;
+    text-shadow: 0 3px 12px #0005;
+}
+
+.hero-stats small {
+    color: #e5edf6;
+}
+
+/* 10. ENQUIRY FORM */
+
+.enquiry {
+    position: relative;
+    z-index: 3;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 25px 70px rgba(0,0,0,.28);
+    border: 1px solid rgba(255,255,255,.8);
+}
+
+/* 11. RESPONSIVE HEADER */
+
+@media(max-width:1100px) {
+    header {
+        height: 76px !important;
+    }
+
+    .brand img {
+        width: 175px !important;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero-layout {
+        grid-template-columns: minmax(0,1fr) 420px;
+        gap: 25px;
+    }
+}
+
+/* TABLET */
+
+@media(max-width:760px) {
+    header {
+        height: 75px !important;
+    }
+
+    .brand img {
+        width: 180px !important;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-top: 40px;
+        padding-bottom: 45px;
+    }
+
+    .hero-copy h1 {
+        font-size: 49px;
+    }
+
+    .enquiry {
+        width: 100%;
+        max-width: 500px;
+        margin: auto;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:430px) {
+    .brand img {
+        width: 160px !important;
+    }
+
+    .hero-copy h1 {
+        font-size: 42px;
+        letter-spacing: -1px;
+    }
+
+    .hero-copy > p {
+        font-size: 14px;
+    }
+
+    .enquiry {
+        padding: 22px 17px;
+    }
+}
+
+/* ==========================================
+   PREMIUM CAMPUS PLACEMENTS SECTION
+   AMITY UNIVERSITY NOIDA
+========================================== */
+
+.placements {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+            radial-gradient(
+                    ellipse at 15% 15%,
+                    rgba(51,105,157,.40),
+                    transparent 42%
+            ),
+            radial-gradient(
+                    ellipse at 90% 85%,
+                    rgba(202,158,38,.13),
+                    transparent 35%
+            ),
+            linear-gradient(
+                    135deg,
+                    #071c35 0%,
+                    #102f52 48%,
+                    #091d35 100%
+            ) !important;
+
+    color: #fff;
+}
+
+/* Decorative ambient lighting */
+
+.placements::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    top: -220px;
+    right: 5%;
+    border-radius: 50%;
+    background: rgba(74,139,198,.16);
+    filter: blur(80px);
+    pointer-events: none;
+}
+
+.placements::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    bottom: -220px;
+    left: 5%;
+    border-radius: 50%;
+    background: rgba(245,196,0,.09);
+    filter: blur(75px);
+    pointer-events: none;
+}
+
+/* Keep content above background effects */
+
+.placements > *,
+.placements .wrap {
+    position: relative;
+    z-index: 1;
+}
+
+/* SECTION HEADING */
+
+.placements .heading h2 {
+    color: #fff;
+    font-size: clamp(36px,4vw,48px);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.placements .heading > span,
+.placements .eyebrow {
+    color: #f5c943;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.placements .heading p {
+    color: #d0dceb;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* STATISTIC CARDS */
+
+.placement-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.placement-grid div {
+    position: relative;
+    min-height: 205px;
+    padding: 35px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+            145deg,
+            rgba(255,255,255,.13),
+            rgba(255,255,255,.045)
+    );
+
+    border: 1px solid rgba(255,255,255,.17);
+
+    box-shadow:
+            0 18px 45px rgba(0,0,0,.15),
+            inset 0 1px 0 rgba(255,255,255,.12);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    transition: transform .35s ease,
+    border-color .35s ease,
+    box-shadow .35s ease;
+}
+
+/* Gold top accent */
+
+.placement-grid div::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 3px;
+    border-radius: 0 0 10px 10px;
+    background: linear-gradient(
+            90deg,
+            #dcae24,
+            #ffe18a
+    );
+}
+
+.placement-grid div:hover {
+    transform: translateY(-9px);
+    border-color: rgba(245,201,67,.65);
+    box-shadow: 0 25px 55px rgba(0,0,0,.25);
+}
+
+/* NUMBERS */
+
+.placement-grid b {
+    font-size: clamp(42px,4.5vw,58px);
+    font-weight: 800;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+            120deg,
+            #fff,
+            #f9d76b
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* CARD DESCRIPTION */
+
+.placement-grid span {
+    color: #e1e9f3;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 15px;
+    max-width: 270px;
+}
+
+/* DISCLAIMER */
+
+.placements .note {
+    color: #b7c6d8;
+    font-size: 11px;
+    margin-top: 28px;
+}
+
+/* TABLET */
+
+@media(max-width:760px) {
+    .placement-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .placement-grid div {
+        min-height: 155px;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:430px) {
+    .placements {
+        background:
+                linear-gradient(
+                        145deg,
+                        #091d35,
+                        #173b60
+                ) !important;
+    }
+
+    .placement-grid b {
+        font-size: 43px;
+    }
+}
+
+/* ==========================================
+   AMITY NOIDA — PROGRAMME / DISCIPLINE SECTION
+   PREMIUM LUXURY REDESIGN
+========================================== */
+
+.areas {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 100px 0;
+    background:
+            radial-gradient(
+                    circle at 10% 10%,
+                    rgba(48,103,157,.09),
+                    transparent 35%
+            ),
+            linear-gradient(180deg,#f7f9fc,#edf3f9) !important;
+}
+
+/* Decorative background glow */
+
+.areas::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    top: -220px;
+    right: -100px;
+    border-radius: 50%;
+    background: rgba(209,171,65,.10);
+    filter: blur(80px);
+    pointer-events: none;
+}
+
+.areas .wrap {
+    position: relative;
+    z-index: 1;
+}
+
+/* SECTION HEADING */
+
+.areas .heading {
+    max-width: 800px;
+    margin-bottom: 55px;
+}
+
+.areas .heading h2 {
+    color: #102d4b;
+    font-size: clamp(35px,4vw,49px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin: 15px 0;
+}
+
+.areas .heading p {
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* PROGRAMME GRID */
+
+.areas .area-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 22px;
+}
+
+/* INDIVIDUAL CARDS */
+
+.areas .area {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 220px;
+    padding: 29px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: linear-gradient(
+            145deg,
+            #ffffff,
+            #f9fbfe
+    );
+
+    border: 1px solid #e3eaf2;
+    border-radius: 18px;
+
+    text-decoration: none;
+    color: #172c43;
+
+    box-shadow:
+            0 5px 18px rgba(15,43,76,.035),
+            0 1px 3px rgba(15,43,76,.03);
+
+    transition:
+            transform .4s cubic-bezier(.22,1,.36,1),
+            box-shadow .4s ease,
+            border-color .4s ease;
+}
+
+/* GOLD TOP ACCENT */
+
+.areas .area::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 25px;
+    width: 42px;
+    height: 3px;
+    border-radius: 0 0 5px 5px;
+    background: linear-gradient(
+            90deg,
+            #b18c24,
+            #f5ce62
+    );
+    transition: width .4s ease;
+}
+
+/* SOFT HOVER GLOW */
+
+.areas .area::after {
+    content: "";
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    right: -85px;
+    bottom: -100px;
+    border-radius: 50%;
+    background: rgba(245,196,0,.09);
+    filter: blur(35px);
+    z-index: -1;
+    transition: all .4s ease;
+}
+
+/* CARD NUMBER */
+
+.areas .area > span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 30px;
+    border-radius: 8px;
+
+    background: #fff7df;
+    color: #a98212;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .5px;
+
+    margin: 5px 0 17px;
+}
+
+/* CARD HEADING */
+
+.areas .area h3 {
+    color: #173452;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 10px;
+    max-width: 250px;
+    transition: color .3s ease;
+}
+
+/* CARD DESCRIPTION */
+
+.areas .area p {
+    color: #8290a0;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ARROW */
+
+.areas .area svg {
+    position: absolute;
+    right: 23px;
+    bottom: 23px;
+
+    width: 21px;
+    height: 21px;
+
+    color: #b18c24;
+    transition: transform .35s ease,
+    color .35s ease;
+}
+
+/* HOVER EFFECT */
+
+.areas .area:hover {
+    transform: translateY(-9px);
+    background: #ffffff;
+    border-color: #d9b84e;
+
+    box-shadow:
+            0 22px 45px rgba(18,49,80,.11),
+            0 5px 15px rgba(18,49,80,.04);
+}
+
+.areas .area:hover::before {
+    width: 75px;
+}
+
+.areas .area:hover::after {
+    transform: scale(1.5);
+    background: rgba(245,196,0,.16);
+}
+
+.areas .area:hover h3 {
+    color: #a47c0d;
+}
+
+.areas .area:hover svg {
+    transform: translate(5px,-5px);
+    color: #d0a51e;
+}
+
+/* TABLET */
+
+@media(max-width:1050px) {
+    .areas .area-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 18px;
+    }
+
+    .areas {
+        padding: 75px 0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+    .areas {
+        padding: 60px 0;
+    }
+
+    .areas .heading {
+        margin-bottom: 32px;
+    }
+
+    .areas .heading h2 {
+        font-size: 34px;
+    }
+
+    .areas .area-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .areas .area {
+        min-height: 180px;
+        padding: 25px 22px;
+        border-radius: 15px;
+    }
+
+    .areas .area h3 {
+        font-size: 17px;
+    }
+
+    .areas .area:hover {
+        transform: translateY(-3px);
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce) {
+    .areas .area,
+    .areas .area::before,
+    .areas .area::after,
+    .areas .area svg {
+        transition: none !important;
+    }
+}
+/* ==========================================
+   AMITY — SCHOLARSHIP SECTION
+   PREMIUM LUXURY REDESIGN
+========================================== */
+
+.scholar {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 105px 0;
+
+    background:
+            radial-gradient(
+                    circle at 90% 15%,
+                    rgba(211,174,78,.12),
+                    transparent 35%
+            ),
+            linear-gradient(
+                    135deg,
+                    #f5f8fc 0%,
+                    #ffffff 55%,
+                    #eef3f9 100%
+            ) !important;
+}
+
+/* Decorative background glow */
+
+.scholar::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    left: -180px;
+    bottom: -180px;
+    border-radius: 50%;
+    background: rgba(26,76,120,.07);
+    filter: blur(75px);
+    pointer-events: none;
+}
+
+.scholar .wrap {
+    position: relative;
+    z-index: 1;
+}
+
+/* MAIN LAYOUT */
+
+.scholarship {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+    gap: 65px;
+}
+
+/* LEFT CONTENT */
+
+.scholarship > div:first-child {
+    max-width: 550px;
+}
+
+.scholarship .eyebrow {
+    display: inline-block;
+    color: #b28b24;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.scholarship h2 {
+    color: #102d4b;
+    font-size: clamp(38px,4vw,53px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+    margin: 15px 0 22px;
+}
+
+.scholarship p {
+    color: #6d7b8c;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+/* CTA BUTTON */
+
+.scholarship .navybtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px 25px;
+    border-radius: 10px;
+
+    background: linear-gradient(
+            120deg,
+            #082b4c,
+            #174b76
+    );
+
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+
+    box-shadow: 0 12px 28px rgba(8,43,76,.17);
+    transition: all .35s ease;
+}
+
+.scholarship .navybtn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 35px rgba(8,43,76,.25);
+    background: #174b76;
+}
+
+/* STATISTICS GRID */
+
+.scholar-stats {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 17px;
+}
+
+/* STAT CARDS */
+
+.scholar-stats > div {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 185px;
+    padding: 27px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 13px;
+
+    background: linear-gradient(
+            145deg,
+            #ffffff,
+            #f6f9fd
+    );
+
+    border: 1px solid #e3eaf2;
+    border-radius: 17px;
+
+    box-shadow:
+            0 8px 25px rgba(16,45,75,.045),
+            inset 0 1px 0 #ffffff;
+
+    transition: all .35s ease;
+}
+
+/* Gold accent */
+
+.scholar-stats > div::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 42px;
+    height: 3px;
+    border-radius: 0 0 5px 5px;
+    background: linear-gradient(
+            90deg,
+            #b18c24,
+            #f5d477
+    );
+}
+
+/* Subtle glow */
+
+.scholar-stats > div::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: -55px;
+    bottom: -55px;
+    border-radius: 50%;
+    background: rgba(224,183,76,.12);
+    filter: blur(20px);
+    transition: transform .35s ease;
+}
+
+/* NUMBERS */
+
+.scholar-stats b {
+    color: #102f50;
+    font-size: clamp(23px,2.1vw,32px);
+    font-weight: 800;
+    letter-spacing: -1.1px;
+    line-height: 1.2;
+}
+
+/* DESCRIPTIONS */
+
+.scholar-stats span {
+    color: #7a8796;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.7;
+}
+
+/* HOVER */
+
+.scholar-stats > div:hover {
+    transform: translateY(-8px);
+    border-color: #d7bb70;
+    box-shadow: 0 20px 40px rgba(16,45,75,.11);
+}
+
+.scholar-stats > div:hover::after {
+    transform: scale(1.8);
+}
+
+/* TABLET */
+
+@media(max-width:1000px) {
+    .scholarship {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .scholarship > div:first-child {
+        max-width: 700px;
+    }
+
+    .scholar-stats > div {
+        min-height: 160px;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+    .scholar {
+        padding: 65px 0;
+    }
+
+    .scholarship {
+        gap: 30px;
+    }
+
+    .scholarship h2 {
+        font-size: 36px;
+    }
+
+    .scholarship p {
+        font-size: 14px;
+    }
+
+    .scholar-stats {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .scholar-stats > div {
+        min-height: 125px;
+        padding: 24px;
+    }
+
+    .scholar-stats b {
+        font-size: 28px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce) {
+    .scholar-stats > div,
+    .scholar-stats > div::after,
+    .scholarship .navybtn {
+        transition: none !important;
+    }
+}
+
+
+/* ==========================================
+   AMITY — FINAL ADMISSION CTA SECTION
+   PREMIUM LUXURY DESIGN
+========================================== */
+
+.last {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 105px 20px !important;
+    text-align: center;
+
+    background:
+            radial-gradient(
+                    ellipse at 50% 110%,
+                    rgba(224,178,53,.19),
+                    transparent 45%
+            ),
+            radial-gradient(
+                    circle at 10% 0%,
+                    rgba(69,120,173,.24),
+                    transparent 38%
+            ),
+            linear-gradient(
+                    125deg,
+                    #071b32 0%,
+                    #10385d 52%,
+                    #082442 100%
+            ) !important;
+}
+
+/* Decorative gold lighting */
+
+.last::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    top: -280px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: rgba(255,207,40,.13);
+    filter: blur(85px);
+    pointer-events: none;
+}
+
+.last::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+            rgba(255,255,255,.12) .7px,
+            transparent .7px
+    );
+    background-size: 28px 28px;
+    opacity: .13;
+    pointer-events: none;
+}
+
+.last .wrap {
+    position: relative;
+    z-index: 2;
+}
+
+/* EYEBROW */
+
+.last .eyebrow {
+    display: inline-block;
+    color: #ffcf32;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+/* MAIN HEADING */
+
+.last h2 {
+    color: #fff;
+    font-size: clamp(40px,5.5vw,66px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.12;
+    max-width: 850px;
+    margin: 20px auto 38px;
+
+    text-shadow: 0 8px 30px rgba(0,0,0,.2);
+}
+
+/* CTA BUTTON */
+
+.last .yellowbtn {
+    position: relative;
+    overflow: hidden;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+
+    padding: 20px 34px;
+    min-height: 62px;
+
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: 12px;
+
+    background: linear-gradient(
+            110deg,
+            #f1bb16,
+            #ffda55,
+            #f1bb16
+    );
+
+    color: #102b48;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+
+    box-shadow:
+            0 12px 30px rgba(0,0,0,.2),
+            0 0 30px rgba(245,196,0,.12);
+
+    transition: all .35s ease;
+}
+
+.last .yellowbtn:hover {
+    transform: translateY(-5px);
+    box-shadow:
+            0 18px 40px rgba(0,0,0,.25),
+            0 0 35px rgba(245,196,0,.25);
+    background: linear-gradient(
+            110deg,
+            #ffdc63,
+            #ffe99c
+    );
+}
+
+/* BUTTON ARROW */
+
+.last .yellowbtn svg {
+    transition: transform .3s ease;
+}
+
+.last .yellowbtn:hover svg {
+    transform: translate(5px,-3px);
+}
+
+/* TABLET */
+
+@media(max-width:760px) {
+    .last {
+        padding: 80px 20px !important;
+    }
+
+    .last h2 {
+        font-size: 43px;
+        letter-spacing: -1px;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:480px) {
+    .last {
+        padding: 65px 18px !important;
+    }
+
+    .last h2 {
+        font-size: 35px;
+        line-height: 1.2;
+        margin-bottom: 30px;
+    }
+
+    .last .yellowbtn {
+        width: 100%;
+        max-width: 340px;
+        padding: 17px 18px;
+        font-size: 12px;
+    }
+}
+
+/* Smooth scroll to admission form */
+html {
+    scroll-behavior: smooth;
+}
+
+#admission-form {
+    scroll-margin-top: 105px;
+}
+
+/* Final CTA button */
+.last .yellowbtn {
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.last .yellowbtn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(245,196,0,.25);
+}

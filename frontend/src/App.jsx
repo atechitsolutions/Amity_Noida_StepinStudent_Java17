@@ -16,6 +16,17 @@ return <><div className="topline"><span>AMITY UNIVERSITY · NOIDA (DELHI NCR)</s
 <section className="scholar section" id="scholarships"><div className="wrap scholarship"><div><span className="eyebrow dark">MERIT & OPPORTUNITY</span><h2>Amity scholarships</h2><p>Scholarships are available across undergraduate and postgraduate programmes, subject to programme-specific eligibility and current policy.</p><a className="navybtn" href="hthttps://noida.amity.edu/" target="_blank">Check official details <ArrowUpRight size={17}/></a></div><div className="scholar-stats"><div><b>53,000+</b><span>Students awarded</span></div><div><b>₹220 Cr.+</b><span>Awarded in scholarships</span></div><div><b>Up to 100%</b><span>Scholarship available</span></div></div></div></section>
 
 <section className="faqs section" id="faqs"><div className="wrap"><div className="heading"><span className="eyebrow dark">NEED TO KNOW</span><h2>Frequently asked questions</h2></div>{[['Where can I find all programmes?','Use the official Amity Noida programme directory to view current programme options.'],['Are scholarships available?','Scholarships are available for eligible programmes. Criteria and award levels can vary by programme and academic year.'],['Can I apply before final results?','Provisional application rules depend on the programme and admission cycle. Confirm the current requirement with the official admissions team.'],['How can I contact Amity Noida?','Use the official contact page for current admissions contact details.']].map(q=><details key={q[0]}><summary>{q[0]} <ChevronDown size={18}/></summary><p>{q[1]}</p></details>)}</div></section>
-<section className="last"><div className="wrap"><span className="eyebrow">2027–28 · APPLICATIONS OPEN</span><h2>Step into your future.</h2><a className="yellowbtn" href="#enquiry">Request admission information <ArrowUpRight size={17}/></a></div></section></main>
+<section className="last"><div className="wrap">
+    <span className="eyebrow">
+        2027–28 · APPLICATIONS OPEN
+    </span>
+
+    <h2>Step into your future.</h2>
+
+    <a className="yellowbtn" href="#enquiry">
+        Admission Now
+        <ArrowUpRight size={19} />
+    </a>
+</div></section></main>
 <footer><div className="wrap footergrid"><div><img className="footerlogo" src="/assets/amity-noida-logo-from-reference.png" alt="Amity University Noida logo"/><p>StepinStudent-operated admission enquiry page. Not the official Amity University website.</p></div><div><h4>EXPLORE</h4><a href="https://noida.amity.edu/" target="_blank">Official Amity website</a><a href="https://noida.amity.edu/admissions/" target="_blank">Admissions</a><a href="https://noida.amity.edu/placements/" target="_blank">Placements</a></div><div><h4>OFFICIAL ADMISSIONS CONTACT</h4><p><MapPin size={15}/> Amity University, Sector 125, Noida, Uttar Pradesh 201313</p><p><Phone size={15}/> +91 9262144444</p><p><Mail size={15}/> admissions@amity.edu</p><a href="https://noida.amity.edu/contact-us" target="_blank">Verify contact details ↗</a></div></div><div className="copyright"><div className="wrap">© 2027 StepinStudent · Independent enquiry microsite</div></div></footer></>}
 export default App;
